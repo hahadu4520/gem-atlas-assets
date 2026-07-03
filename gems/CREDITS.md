@@ -29,3 +29,20 @@ All images sourced from Wikimedia Commons. Resized to 384x384, JPEG q80.
 | spinel.jpg | Spinel | File:Spinel-162832.jpg | CC BY-SA 3.0 |
 | alexandrite.jpg | Alexandrite | File:Alexandrite 26.75cts.jpg | CC BY-SA 3.0 |
 | pearl.jpg | Pearl (akoya strand) | File:Strand-of-akoya-pearls.jpg | Public domain |
+
+## Batch 3
+
+| File | Gem | Source (Commons) | License |
+|------|-----|------------------|---------|
+| morganite.jpg | Morganite (pink beryl) | File:Beryl-Quartz-morganite brazil1.jpg | CC BY-SA 3.0 |
+| zircon.jpg | Zircon | File:Zircon-dtn1a.jpg | CC BY-SA 3.0 |
+| peridot.jpg | Peridot (olivine) | File:Olivine (peridot).jpg | Public domain |
+| prehnite.jpg | Prehnite | File:Prehnite - Southbury, Connecticut, USA.jpg | CC BY-SA 4.0 |
+| citrine.jpg | Citrine | File:Rough Citrine Cristals Quartz from Brasil.jpg | CC BY-SA 4.0 |
+| rosequartz.jpg | Rose quartz | File:Rose quartz specimen.jpg | CC BY 2.0 |
+| tigereye.jpg | Tiger's eye | File:Tiger eye (GeoDIL number - 702).jpg | CC0 |
+| malachite.jpg | Malachite | File:Malachite-282267.jpg | CC BY-SA 3.0 |
+| rhodochrosite.jpg | Rhodochrosite | File:Rhodochrosite-261714.jpg | CC BY-SA 3.0 |
+| amber.jpg | Baltic amber | File:Tumble-polished Baltic amber 1.jpg | CC BY-SA 4.0 |
+| coral.jpg | Red coral | File:Red coral beads.jpg | CC BY-SA 3.0 |
+| labradorite.jpg | Labradorite | File:Blue flash Labradorite.jpg | CC0 |
